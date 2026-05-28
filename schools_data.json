@@ -13,9 +13,12 @@
     "classes": 18,
     "staff": 45,
     "is_small": false,
-    "predicted_5y": 336,
+    "predicted_5y": 405,
     "risk_level": "안정",
-    "safety_score": 82
+    "safety_score": 82,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "갈마중학교",
@@ -31,9 +34,12 @@
     "classes": 15,
     "staff": 40,
     "is_small": false,
-    "predicted_5y": 292,
+    "predicted_5y": 342,
     "risk_level": "주의",
-    "safety_score": 86
+    "safety_score": 86,
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "기성중학교",
@@ -50,17 +56,26 @@
     "staff": 15,
     "is_small": true,
     "integration_analysis": {
-      "name": "기성중학교",
-      "current_students": 45,
-      "is_small": true,
-      "nearby_households": 0,
-      "nearby_apts_count": 0,
-      "integration_candidates": []
+      "integration_candidates": [
+        {
+          "target_name": "대전봉우중학교",
+          "distance": 5.1,
+          "target_students": 630
+        },
+        {
+          "target_name": "진잠중학교",
+          "distance": 5.2,
+          "target_students": 490
+        }
+      ]
     },
-    "predicted_5y": 38,
+    "predicted_5y": 36,
     "risk_level": "심각",
     "safety_score": 93,
-    "space_proposal": "AI 창의융합 체험장"
+    "space_proposal": "통합 후 유휴 공간을 'AI 에듀테크 체험관' 및 '지역 평생학습 거점'으로 활용 제안",
+    "extinction_risk": "상",
+    "risk_reason": "학생 수 250명 미만으로 소규모 학교 기준에 해당하며, 최근 3개년 감소율이 15% 이상으로 급격한 소멸 위험이 감지됨.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대덕중학교",
@@ -76,9 +91,12 @@
     "classes": 21,
     "staff": 52,
     "is_small": false,
-    "predicted_5y": 458,
+    "predicted_5y": 522,
     "risk_level": "안정",
-    "safety_score": 95
+    "safety_score": 95,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전가양중학교",
@@ -94,9 +112,12 @@
     "classes": 18,
     "staff": 43,
     "is_small": false,
-    "predicted_5y": 315,
+    "predicted_5y": 378,
     "risk_level": "안정",
-    "safety_score": 96
+    "safety_score": 96,
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전가오중학교",
@@ -112,9 +133,12 @@
     "classes": 24,
     "staff": 55,
     "is_small": false,
-    "predicted_5y": 501,
+    "predicted_5y": 558,
     "risk_level": "안정",
-    "safety_score": 85
+    "safety_score": 85,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전갑천중학교",
@@ -130,9 +154,12 @@
     "classes": 18,
     "staff": 48,
     "is_small": false,
-    "predicted_5y": 424,
+    "predicted_5y": 459,
     "risk_level": "안정",
-    "safety_score": 94
+    "safety_score": 94,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전경덕중학교",
@@ -148,9 +175,12 @@
     "classes": 15,
     "staff": 38,
     "is_small": false,
-    "predicted_5y": 260,
+    "predicted_5y": 315,
     "risk_level": "주의",
-    "safety_score": 85
+    "safety_score": 85,
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전관저중학교",
@@ -166,9 +196,12 @@
     "classes": 27,
     "staff": 62,
     "is_small": false,
-    "predicted_5y": 569,
+    "predicted_5y": 648,
     "risk_level": "안정",
-    "safety_score": 89
+    "safety_score": 89,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전관평중학교",
@@ -184,9 +217,12 @@
     "classes": 24,
     "staff": 58,
     "is_small": false,
-    "predicted_5y": 518,
+    "predicted_5y": 612,
     "risk_level": "안정",
-    "safety_score": 78
+    "safety_score": 78,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전괴정중학교",
@@ -202,9 +238,12 @@
     "classes": 21,
     "staff": 50,
     "is_small": false,
-    "predicted_5y": 414,
+    "predicted_5y": 486,
     "risk_level": "안정",
-    "safety_score": 78
+    "safety_score": 78,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전구봉중학교",
@@ -220,9 +259,12 @@
     "classes": 24,
     "staff": 57,
     "is_small": false,
-    "predicted_5y": 531,
+    "predicted_5y": 585,
     "risk_level": "안정",
-    "safety_score": 92
+    "safety_score": 92,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전글꽃중학교",
@@ -238,9 +280,12 @@
     "classes": 30,
     "staff": 70,
     "is_small": false,
-    "predicted_5y": 724,
+    "predicted_5y": 765,
     "risk_level": "안정",
-    "safety_score": 80
+    "safety_score": 80,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전남선중학교",
@@ -256,9 +301,12 @@
     "classes": 18,
     "staff": 42,
     "is_small": false,
-    "predicted_5y": 301,
+    "predicted_5y": 369,
     "risk_level": "안정",
-    "safety_score": 76
+    "safety_score": 76,
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전내동중학교",
@@ -274,9 +322,12 @@
     "classes": 21,
     "staff": 53,
     "is_small": false,
-    "predicted_5y": 491,
+    "predicted_5y": 531,
     "risk_level": "안정",
-    "safety_score": 98
+    "safety_score": 98,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전노은중학교",
@@ -292,9 +343,12 @@
     "classes": 27,
     "staff": 65,
     "is_small": false,
-    "predicted_5y": 588,
+    "predicted_5y": 702,
     "risk_level": "안정",
-    "safety_score": 76
+    "safety_score": 76,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전느리울중학교",
@@ -310,9 +364,12 @@
     "classes": 27,
     "staff": 63,
     "is_small": false,
-    "predicted_5y": 607,
+    "predicted_5y": 666,
     "risk_level": "안정",
-    "safety_score": 79
+    "safety_score": 79,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전대문중학교",
@@ -327,7 +384,7 @@
     "g3": 95,
     "classes": 12,
     "staff": 32,
-    "is_small": true,
+    "is_small": false,
     "integration_analysis": {
       "name": "대전대문중학교",
       "current_students": 280,
@@ -352,10 +409,13 @@
         }
       ]
     },
-    "predicted_5y": 220,
+    "predicted_5y": 252,
     "risk_level": "주의",
     "safety_score": 76,
-    "space_proposal": "청소년 문화의 집"
+    "space_proposal": "청소년 문화의 집",
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전대성여자중학교",
@@ -371,9 +431,12 @@
     "classes": 15,
     "staff": 39,
     "is_small": false,
-    "predicted_5y": 293,
+    "predicted_5y": 324,
     "risk_level": "주의",
-    "safety_score": 77
+    "safety_score": 77,
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전대성중학교",
@@ -389,9 +452,12 @@
     "classes": 18,
     "staff": 46,
     "is_small": false,
-    "predicted_5y": 367,
+    "predicted_5y": 432,
     "risk_level": "안정",
-    "safety_score": 98
+    "safety_score": 98,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전대신중학교",
@@ -407,9 +473,12 @@
     "classes": 18,
     "staff": 49,
     "is_small": false,
-    "predicted_5y": 385,
+    "predicted_5y": 468,
     "risk_level": "안정",
-    "safety_score": 89
+    "safety_score": 89,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전대청중학교",
@@ -425,9 +494,12 @@
     "classes": 18,
     "staff": 44,
     "is_small": false,
-    "predicted_5y": 330,
+    "predicted_5y": 387,
     "risk_level": "안정",
-    "safety_score": 85
+    "safety_score": 85,
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전대화중학교",
@@ -444,33 +516,26 @@
     "staff": 28,
     "is_small": true,
     "integration_analysis": {
-      "name": "대전대화중학교",
-      "current_students": 210,
-      "is_small": true,
-      "nearby_households": 2877,
-      "nearby_apts_count": 13,
       "integration_candidates": [
         {
-          "target_name": "회덕중학교",
-          "distance": 1.43,
-          "target_students": 320
-        },
-        {
           "target_name": "중리중학교",
-          "distance": 1.82,
+          "distance": 1.8,
           "target_students": 430
         },
         {
-          "target_name": "대전삼천중학교",
-          "distance": 1.87,
-          "target_students": 980
+          "target_name": "대전문정중학교",
+          "distance": 1.9,
+          "target_students": 1100
         }
       ]
     },
-    "predicted_5y": 163,
+    "predicted_5y": 168,
     "risk_level": "심각",
     "safety_score": 97,
-    "space_proposal": "늘봄학교 통합지원센터"
+    "space_proposal": "통합 후 유휴 공간을 'AI 에듀테크 체험관' 및 '지역 평생학습 거점'으로 활용 제안",
+    "extinction_risk": "상",
+    "risk_reason": "학생 수 250명 미만으로 소규모 학교 기준에 해당하며, 최근 3개년 감소율이 15% 이상으로 급격한 소멸 위험이 감지됨.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전덕명중학교",
@@ -486,9 +551,12 @@
     "classes": 12,
     "staff": 35,
     "is_small": false,
-    "predicted_5y": 270,
+    "predicted_5y": 288,
     "risk_level": "주의",
-    "safety_score": 81
+    "safety_score": 81,
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전도마중학교",
@@ -504,9 +572,12 @@
     "classes": 15,
     "staff": 37,
     "is_small": false,
-    "predicted_5y": 271,
+    "predicted_5y": 306,
     "risk_level": "주의",
-    "safety_score": 80
+    "safety_score": 80,
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전도안중학교",
@@ -522,9 +593,12 @@
     "classes": 30,
     "staff": 68,
     "is_small": false,
-    "predicted_5y": 697,
+    "predicted_5y": 738,
     "risk_level": "안정",
-    "safety_score": 80
+    "safety_score": 80,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전동산중학교",
@@ -540,9 +614,12 @@
     "classes": 18,
     "staff": 42,
     "is_small": false,
-    "predicted_5y": 334,
+    "predicted_5y": 369,
     "risk_level": "안정",
-    "safety_score": 91
+    "safety_score": 91,
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전동화중학교",
@@ -558,9 +635,12 @@
     "classes": 24,
     "staff": 59,
     "is_small": false,
-    "predicted_5y": 553,
+    "predicted_5y": 621,
     "risk_level": "안정",
-    "safety_score": 75
+    "safety_score": 75,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전두리중학교",
@@ -576,9 +656,12 @@
     "classes": 21,
     "staff": 52,
     "is_small": false,
-    "predicted_5y": 429,
+    "predicted_5y": 522,
     "risk_level": "안정",
-    "safety_score": 95
+    "safety_score": 95,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전둔곡중학교",
@@ -595,33 +678,26 @@
     "staff": 30,
     "is_small": true,
     "integration_analysis": {
-      "name": "대전둔곡중학교",
-      "current_students": 240,
-      "is_small": true,
-      "nearby_households": 0,
-      "nearby_apts_count": 0,
       "integration_candidates": [
         {
           "target_name": "대전봉산중학교",
-          "distance": 1.17,
+          "distance": 1.2,
           "target_students": 420
         },
         {
           "target_name": "대전송강중학교",
-          "distance": 1.96,
+          "distance": 2.0,
           "target_students": 440
-        },
-        {
-          "target_name": "대전두리중학교",
-          "distance": 2.74,
-          "target_students": 580
         }
       ]
     },
-    "predicted_5y": 194,
+    "predicted_5y": 192,
     "risk_level": "심각",
     "safety_score": 76,
-    "space_proposal": "청소년 문화의 집"
+    "space_proposal": "통합 후 유휴 공간을 'AI 에듀테크 체험관' 및 '지역 평생학습 거점'으로 활용 제안",
+    "extinction_risk": "상",
+    "risk_reason": "학생 수 250명 미만으로 소규모 학교 기준에 해당하며, 최근 3개년 감소율이 15% 이상으로 급격한 소멸 위험이 감지됨.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전둔산중학교",
@@ -637,9 +713,12 @@
     "classes": 27,
     "staff": 64,
     "is_small": false,
-    "predicted_5y": 599,
+    "predicted_5y": 684,
     "risk_level": "안정",
-    "safety_score": 96
+    "safety_score": 96,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전둔원중학교",
@@ -655,9 +734,12 @@
     "classes": 24,
     "staff": 54,
     "is_small": false,
-    "predicted_5y": 520,
+    "predicted_5y": 549,
     "risk_level": "안정",
-    "safety_score": 89
+    "safety_score": 89,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전만년중학교",
@@ -673,9 +755,12 @@
     "classes": 21,
     "staff": 50,
     "is_small": false,
-    "predicted_5y": 451,
+    "predicted_5y": 477,
     "risk_level": "안정",
-    "safety_score": 87
+    "safety_score": 87,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전매봉중학교",
@@ -691,9 +776,12 @@
     "classes": 18,
     "staff": 47,
     "is_small": false,
-    "predicted_5y": 374,
+    "predicted_5y": 441,
     "risk_level": "안정",
-    "safety_score": 86
+    "safety_score": 86,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전문정중학교",
@@ -709,9 +797,12 @@
     "classes": 36,
     "staff": 85,
     "is_small": false,
-    "predicted_5y": 933,
+    "predicted_5y": 990,
     "risk_level": "안정",
-    "safety_score": 88
+    "safety_score": 88,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전문지중학교",
@@ -727,9 +818,12 @@
     "classes": 21,
     "staff": 52,
     "is_small": false,
-    "predicted_5y": 434,
+    "predicted_5y": 513,
     "risk_level": "안정",
-    "safety_score": 83
+    "safety_score": 83,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전문화여자중학교",
@@ -745,9 +839,12 @@
     "classes": 12,
     "staff": 34,
     "is_small": false,
-    "predicted_5y": 266,
+    "predicted_5y": 279,
     "risk_level": "주의",
-    "safety_score": 79
+    "safety_score": 79,
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전버드내중학교",
@@ -763,9 +860,12 @@
     "classes": 27,
     "staff": 63,
     "is_small": false,
-    "predicted_5y": 575,
+    "predicted_5y": 657,
     "risk_level": "안정",
-    "safety_score": 89
+    "safety_score": 89,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전법동중학교",
@@ -781,9 +881,12 @@
     "classes": 15,
     "staff": 41,
     "is_small": false,
-    "predicted_5y": 311,
+    "predicted_5y": 351,
     "risk_level": "안정",
-    "safety_score": 75
+    "safety_score": 75,
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전변동중학교",
@@ -799,9 +902,12 @@
     "classes": 18,
     "staff": 45,
     "is_small": false,
-    "predicted_5y": 373,
+    "predicted_5y": 414,
     "risk_level": "안정",
-    "safety_score": 79
+    "safety_score": 79,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전봉명중학교",
@@ -817,9 +923,12 @@
     "classes": 21,
     "staff": 51,
     "is_small": false,
-    "predicted_5y": 440,
+    "predicted_5y": 495,
     "risk_level": "안정",
-    "safety_score": 85
+    "safety_score": 85,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전봉산중학교",
@@ -835,9 +944,12 @@
     "classes": 18,
     "staff": 43,
     "is_small": false,
-    "predicted_5y": 310,
+    "predicted_5y": 378,
     "risk_level": "안정",
-    "safety_score": 94
+    "safety_score": 94,
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전봉우중학교",
@@ -853,9 +965,12 @@
     "classes": 24,
     "staff": 56,
     "is_small": false,
-    "predicted_5y": 526,
+    "predicted_5y": 567,
     "risk_level": "안정",
-    "safety_score": 82
+    "safety_score": 82,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전삼육중학교",
@@ -872,33 +987,26 @@
     "staff": 25,
     "is_small": true,
     "integration_analysis": {
-      "name": "대전삼육중학교",
-      "current_students": 240,
-      "is_small": true,
-      "nearby_households": 5073,
-      "nearby_apts_count": 19,
       "integration_candidates": [
         {
-          "target_name": "대전도마중학교",
-          "distance": 0.42,
-          "target_students": 340
-        },
-        {
           "target_name": "대전신계중학교",
-          "distance": 0.97,
+          "distance": 1.0,
           "target_students": 660
         },
         {
-          "target_name": "동방여자중학교",
-          "distance": 1.0,
-          "target_students": 390
+          "target_name": "대전버드내중학교",
+          "distance": 1.8,
+          "target_students": 730
         }
       ]
     },
-    "predicted_5y": 187,
+    "predicted_5y": 192,
     "risk_level": "심각",
     "safety_score": 98,
-    "space_proposal": "늘봄학교 통합지원센터"
+    "space_proposal": "통합 후 유휴 공간을 'AI 에듀테크 체험관' 및 '지역 평생학습 거점'으로 활용 제안",
+    "extinction_risk": "상",
+    "risk_reason": "학생 수 250명 미만으로 소규모 학교 기준에 해당하며, 최근 3개년 감소율이 15% 이상으로 급격한 소멸 위험이 감지됨.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전삼천중학교",
@@ -914,9 +1022,12 @@
     "classes": 33,
     "staff": 78,
     "is_small": false,
-    "predicted_5y": 825,
+    "predicted_5y": 882,
     "risk_level": "안정",
-    "safety_score": 81
+    "safety_score": 81,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전새미래중학교",
@@ -932,9 +1043,12 @@
     "classes": 18,
     "staff": 46,
     "is_small": false,
-    "predicted_5y": 394,
+    "predicted_5y": 423,
     "risk_level": "안정",
-    "safety_score": 85
+    "safety_score": 85,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전서중학교",
@@ -950,9 +1064,12 @@
     "classes": 15,
     "staff": 36,
     "is_small": false,
-    "predicted_5y": 245,
+    "predicted_5y": 297,
     "risk_level": "주의",
-    "safety_score": 80
+    "safety_score": 80,
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전송강중학교",
@@ -968,9 +1085,12 @@
     "classes": 18,
     "staff": 44,
     "is_small": false,
-    "predicted_5y": 376,
+    "predicted_5y": 396,
     "risk_level": "안정",
-    "safety_score": 95
+    "safety_score": 95,
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전송촌중학교",
@@ -986,9 +1106,12 @@
     "classes": 27,
     "staff": 61,
     "is_small": false,
-    "predicted_5y": 551,
+    "predicted_5y": 639,
     "risk_level": "안정",
-    "safety_score": 90
+    "safety_score": 90,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전신계중학교",
@@ -1004,9 +1127,12 @@
     "classes": 24,
     "staff": 58,
     "is_small": false,
-    "predicted_5y": 541,
+    "predicted_5y": 594,
     "risk_level": "안정",
-    "safety_score": 81
+    "safety_score": 81,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전신일중학교",
@@ -1022,9 +1148,12 @@
     "classes": 18,
     "staff": 47,
     "is_small": false,
-    "predicted_5y": 376,
+    "predicted_5y": 432,
     "risk_level": "안정",
-    "safety_score": 83
+    "safety_score": 83,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전어은중학교",
@@ -1040,9 +1169,12 @@
     "classes": 21,
     "staff": 51,
     "is_small": false,
-    "predicted_5y": 415,
+    "predicted_5y": 504,
     "risk_level": "안정",
-    "safety_score": 84
+    "safety_score": 84,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전여자중학교",
@@ -1058,9 +1190,12 @@
     "classes": 15,
     "staff": 40,
     "is_small": false,
-    "predicted_5y": 304,
+    "predicted_5y": 333,
     "risk_level": "안정",
-    "safety_score": 91
+    "safety_score": 91,
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전외삼중학교",
@@ -1076,9 +1211,12 @@
     "classes": 24,
     "staff": 57,
     "is_small": false,
-    "predicted_5y": 536,
+    "predicted_5y": 576,
     "risk_level": "안정",
-    "safety_score": 77
+    "safety_score": 77,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전용운중학교",
@@ -1093,7 +1231,7 @@
     "g3": 100,
     "classes": 12,
     "staff": 33,
-    "is_small": true,
+    "is_small": false,
     "integration_analysis": {
       "name": "대전용운중학교",
       "current_students": 290,
@@ -1118,10 +1256,13 @@
         }
       ]
     },
-    "predicted_5y": 229,
+    "predicted_5y": 261,
     "risk_level": "주의",
     "safety_score": 91,
-    "space_proposal": "청소년 문화의 집"
+    "space_proposal": "청소년 문화의 집",
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전용전중학교",
@@ -1137,9 +1278,12 @@
     "classes": 18,
     "staff": 44,
     "is_small": false,
-    "predicted_5y": 341,
+    "predicted_5y": 387,
     "risk_level": "안정",
-    "safety_score": 98
+    "safety_score": 98,
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전원신흥중학교",
@@ -1155,9 +1299,12 @@
     "classes": 18,
     "staff": 48,
     "is_small": false,
-    "predicted_5y": 423,
+    "predicted_5y": 459,
     "risk_level": "안정",
-    "safety_score": 86
+    "safety_score": 86,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전월평중학교",
@@ -1173,9 +1320,12 @@
     "classes": 15,
     "staff": 38,
     "is_small": false,
-    "predicted_5y": 280,
+    "predicted_5y": 315,
     "risk_level": "주의",
-    "safety_score": 78
+    "safety_score": 78,
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전은어송중학교",
@@ -1191,9 +1341,12 @@
     "classes": 24,
     "staff": 59,
     "is_small": false,
-    "predicted_5y": 511,
+    "predicted_5y": 612,
     "risk_level": "안정",
-    "safety_score": 84
+    "safety_score": 84,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전자운중학교",
@@ -1209,9 +1362,12 @@
     "classes": 18,
     "staff": 43,
     "is_small": false,
-    "predicted_5y": 320,
+    "predicted_5y": 378,
     "risk_level": "안정",
-    "safety_score": 97
+    "safety_score": 97,
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전장대중학교",
@@ -1227,9 +1383,12 @@
     "classes": 21,
     "staff": 50,
     "is_small": false,
-    "predicted_5y": 418,
+    "predicted_5y": 477,
     "risk_level": "안정",
-    "safety_score": 75
+    "safety_score": 75,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전전민중학교",
@@ -1245,9 +1404,12 @@
     "classes": 27,
     "staff": 63,
     "is_small": false,
-    "predicted_5y": 616,
+    "predicted_5y": 666,
     "risk_level": "안정",
-    "safety_score": 89
+    "safety_score": 89,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전정림중학교",
@@ -1263,9 +1425,12 @@
     "classes": 12,
     "staff": 34,
     "is_small": false,
-    "predicted_5y": 230,
+    "predicted_5y": 279,
     "risk_level": "주의",
-    "safety_score": 93
+    "safety_score": 93,
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전제일중학교",
@@ -1280,7 +1445,7 @@
     "g3": 95,
     "classes": 12,
     "staff": 32,
-    "is_small": true,
+    "is_small": false,
     "integration_analysis": {
       "name": "대전제일중학교",
       "current_students": 280,
@@ -1305,10 +1470,13 @@
         }
       ]
     },
-    "predicted_5y": 229,
+    "predicted_5y": 252,
     "risk_level": "주의",
     "safety_score": 91,
-    "space_proposal": "청소년 문화의 집"
+    "space_proposal": "청소년 문화의 집",
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전중앙여자중학교",
@@ -1324,9 +1492,12 @@
     "classes": 15,
     "staff": 39,
     "is_small": false,
-    "predicted_5y": 280,
+    "predicted_5y": 324,
     "risk_level": "주의",
-    "safety_score": 86
+    "safety_score": 86,
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전중앙중학교",
@@ -1342,9 +1513,12 @@
     "classes": 18,
     "staff": 45,
     "is_small": false,
-    "predicted_5y": 342,
+    "predicted_5y": 405,
     "risk_level": "안정",
-    "safety_score": 88
+    "safety_score": 88,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전중학교",
@@ -1360,9 +1534,12 @@
     "classes": 18,
     "staff": 42,
     "is_small": false,
-    "predicted_5y": 344,
+    "predicted_5y": 369,
     "risk_level": "안정",
-    "safety_score": 82
+    "safety_score": 82,
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전지족중학교",
@@ -1378,9 +1555,12 @@
     "classes": 27,
     "staff": 66,
     "is_small": false,
-    "predicted_5y": 620,
+    "predicted_5y": 711,
     "risk_level": "안정",
-    "safety_score": 82
+    "safety_score": 82,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전체육중학교",
@@ -1397,33 +1577,26 @@
     "staff": 25,
     "is_small": true,
     "integration_analysis": {
-      "name": "대전체육중학교",
-      "current_students": 120,
-      "is_small": true,
-      "nearby_households": 2951,
-      "nearby_apts_count": 3,
       "integration_candidates": [
         {
           "target_name": "대전도안중학교",
-          "distance": 0.62,
+          "distance": 0.6,
           "target_students": 820
         },
         {
           "target_name": "대전원신흥중학교",
-          "distance": 0.75,
+          "distance": 0.7,
           "target_students": 510
-        },
-        {
-          "target_name": "대전봉명중학교",
-          "distance": 1.43,
-          "target_students": 550
         }
       ]
     },
-    "predicted_5y": 97,
+    "predicted_5y": 96,
     "risk_level": "심각",
     "safety_score": 93,
-    "space_proposal": "청소년 문화의 집"
+    "space_proposal": "통합 후 유휴 공간을 'AI 에듀테크 체험관' 및 '지역 평생학습 거점'으로 활용 제안",
+    "extinction_risk": "상",
+    "risk_reason": "학생 수 250명 미만으로 소규모 학교 기준에 해당하며, 최근 3개년 감소율이 15% 이상으로 급격한 소멸 위험이 감지됨.",
+    "exclude_from_analysis": true
   },
   {
     "name": "대전탄방중학교",
@@ -1439,9 +1612,12 @@
     "classes": 39,
     "staff": 92,
     "is_small": false,
-    "predicted_5y": 1052,
+    "predicted_5y": 1125,
     "risk_level": "안정",
-    "safety_score": 94
+    "safety_score": 94,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전태평중학교",
@@ -1457,9 +1633,12 @@
     "classes": 24,
     "staff": 55,
     "is_small": false,
-    "predicted_5y": 485,
+    "predicted_5y": 558,
     "risk_level": "안정",
-    "safety_score": 94
+    "safety_score": 94,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "대전하기중학교",
@@ -1475,9 +1654,12 @@
     "classes": 21,
     "staff": 50,
     "is_small": false,
-    "predicted_5y": 423,
+    "predicted_5y": 486,
     "risk_level": "안정",
-    "safety_score": 93
+    "safety_score": 93,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "동대전중학교",
@@ -1493,9 +1675,12 @@
     "classes": 18,
     "staff": 47,
     "is_small": false,
-    "predicted_5y": 389,
+    "predicted_5y": 432,
     "risk_level": "안정",
-    "safety_score": 96
+    "safety_score": 96,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "동명중학교",
@@ -1512,17 +1697,26 @@
     "staff": 18,
     "is_small": true,
     "integration_analysis": {
-      "name": "동명중학교",
-      "current_students": 60,
-      "is_small": true,
-      "nearby_households": 1489,
-      "nearby_apts_count": 2,
-      "integration_candidates": []
+      "integration_candidates": [
+        {
+          "target_name": "대전가양중학교",
+          "distance": 4.8,
+          "target_students": 420
+        },
+        {
+          "target_name": "우송중학교",
+          "distance": 4.9,
+          "target_students": 410
+        }
+      ]
     },
-    "predicted_5y": 44,
+    "predicted_5y": 48,
     "risk_level": "심각",
     "safety_score": 87,
-    "space_proposal": "늘봄학교 통합지원센터"
+    "space_proposal": "통합 후 유휴 공간을 'AI 에듀테크 체험관' 및 '지역 평생학습 거점'으로 활용 제안",
+    "extinction_risk": "상",
+    "risk_reason": "학생 수 250명 미만으로 소규모 학교 기준에 해당하며, 최근 3개년 감소율이 15% 이상으로 급격한 소멸 위험이 감지됨.",
+    "exclude_from_analysis": true
   },
   {
     "name": "동방여자중학교",
@@ -1538,9 +1732,12 @@
     "classes": 15,
     "staff": 41,
     "is_small": false,
-    "predicted_5y": 293,
+    "predicted_5y": 351,
     "risk_level": "주의",
-    "safety_score": 89
+    "safety_score": 89,
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "동신중학교",
@@ -1555,7 +1752,7 @@
     "g3": 90,
     "classes": 12,
     "staff": 31,
-    "is_small": true,
+    "is_small": false,
     "integration_analysis": {
       "name": "동신중학교",
       "current_students": 270,
@@ -1564,10 +1761,13 @@
       "nearby_apts_count": 0,
       "integration_candidates": []
     },
-    "predicted_5y": 225,
+    "predicted_5y": 243,
     "risk_level": "주의",
     "safety_score": 93,
-    "space_proposal": "늘봄학교 통합지원센터"
+    "space_proposal": "늘봄학교 통합지원센터",
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "보문중학교",
@@ -1583,9 +1783,12 @@
     "classes": 18,
     "staff": 43,
     "is_small": false,
-    "predicted_5y": 333,
+    "predicted_5y": 378,
     "risk_level": "안정",
-    "safety_score": 81
+    "safety_score": 81,
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "성덕중학교",
@@ -1601,9 +1804,12 @@
     "classes": 12,
     "staff": 34,
     "is_small": false,
-    "predicted_5y": 259,
+    "predicted_5y": 279,
     "risk_level": "주의",
-    "safety_score": 84
+    "safety_score": 84,
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "신탄중앙중학교",
@@ -1619,9 +1825,12 @@
     "classes": 18,
     "staff": 45,
     "is_small": false,
-    "predicted_5y": 358,
+    "predicted_5y": 405,
     "risk_level": "안정",
-    "safety_score": 96
+    "safety_score": 96,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "신탄진중학교",
@@ -1637,9 +1846,12 @@
     "classes": 15,
     "staff": 40,
     "is_small": false,
-    "predicted_5y": 313,
+    "predicted_5y": 342,
     "risk_level": "안정",
-    "safety_score": 84
+    "safety_score": 84,
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "오정중학교",
@@ -1654,7 +1866,7 @@
     "g3": 90,
     "classes": 12,
     "staff": 30,
-    "is_small": true,
+    "is_small": false,
     "integration_analysis": {
       "name": "오정중학교",
       "current_students": 260,
@@ -1679,10 +1891,13 @@
         }
       ]
     },
-    "predicted_5y": 216,
+    "predicted_5y": 234,
     "risk_level": "주의",
     "safety_score": 83,
-    "space_proposal": "지역사회 평생학습관"
+    "space_proposal": "지역사회 평생학습관",
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "우송중학교",
@@ -1698,9 +1913,12 @@
     "classes": 18,
     "staff": 42,
     "is_small": false,
-    "predicted_5y": 319,
+    "predicted_5y": 369,
     "risk_level": "안정",
-    "safety_score": 87
+    "safety_score": 87,
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "유성중학교",
@@ -1716,9 +1934,12 @@
     "classes": 21,
     "staff": 53,
     "is_small": false,
-    "predicted_5y": 468,
+    "predicted_5y": 531,
     "risk_level": "안정",
-    "safety_score": 92
+    "safety_score": 92,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "중리중학교",
@@ -1734,9 +1955,12 @@
     "classes": 18,
     "staff": 44,
     "is_small": false,
-    "predicted_5y": 336,
+    "predicted_5y": 387,
     "risk_level": "안정",
-    "safety_score": 84
+    "safety_score": 84,
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "진잠중학교",
@@ -1752,9 +1976,12 @@
     "classes": 18,
     "staff": 47,
     "is_small": false,
-    "predicted_5y": 379,
+    "predicted_5y": 441,
     "risk_level": "안정",
-    "safety_score": 84
+    "safety_score": 84,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "청란여자중학교",
@@ -1769,7 +1996,7 @@
     "g3": 85,
     "classes": 9,
     "staff": 29,
-    "is_small": true,
+    "is_small": false,
     "integration_analysis": {
       "name": "청란여자중학교",
       "current_students": 250,
@@ -1794,10 +2021,13 @@
         }
       ]
     },
-    "predicted_5y": 207,
+    "predicted_5y": 225,
     "risk_level": "주의",
     "safety_score": 81,
-    "space_proposal": "청소년 문화의 집"
+    "space_proposal": "청소년 문화의 집",
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "충남여자중학교",
@@ -1813,9 +2043,12 @@
     "classes": 30,
     "staff": 72,
     "is_small": false,
-    "predicted_5y": 706,
+    "predicted_5y": 792,
     "risk_level": "안정",
-    "safety_score": 76
+    "safety_score": 76,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "충남중학교",
@@ -1831,9 +2064,12 @@
     "classes": 18,
     "staff": 46,
     "is_small": false,
-    "predicted_5y": 382,
+    "predicted_5y": 423,
     "risk_level": "안정",
-    "safety_score": 79
+    "safety_score": 79,
+    "extinction_risk": "하",
+    "risk_reason": "학생 수 450명 이상으로 안정적인 교육 환경을 유지하고 있으나, 장기적인 학령 인구 감소 추세에 대한 모니터링 필요.",
+    "exclude_from_analysis": false
   },
   {
     "name": "한밭여자중학교",
@@ -1849,9 +2085,12 @@
     "classes": 15,
     "staff": 37,
     "is_small": false,
-    "predicted_5y": 267,
+    "predicted_5y": 306,
     "risk_level": "주의",
-    "safety_score": 78
+    "safety_score": 78,
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "한밭중학교",
@@ -1867,9 +2106,12 @@
     "classes": 18,
     "staff": 42,
     "is_small": false,
-    "predicted_5y": 332,
+    "predicted_5y": 369,
     "risk_level": "안정",
-    "safety_score": 89
+    "safety_score": 89,
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "호수돈여자중학교",
@@ -1885,9 +2127,12 @@
     "classes": 15,
     "staff": 40,
     "is_small": false,
-    "predicted_5y": 288,
+    "predicted_5y": 342,
     "risk_level": "주의",
-    "safety_score": 79
+    "safety_score": 79,
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   },
   {
     "name": "회덕중학교",
@@ -1903,8 +2148,11 @@
     "classes": 12,
     "staff": 35,
     "is_small": false,
-    "predicted_5y": 240,
+    "predicted_5y": 288,
     "risk_level": "주의",
-    "safety_score": 81
+    "safety_score": 81,
+    "extinction_risk": "중",
+    "risk_reason": "학생 수 450명 미만으로 주의가 필요한 단계이며, 인근 배후 수요(아파트)의 학령 인구 유입이 정체된 상태임.",
+    "exclude_from_analysis": false
   }
 ]
